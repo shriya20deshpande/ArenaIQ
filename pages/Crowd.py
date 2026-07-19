@@ -1,5 +1,8 @@
 import streamlit as st
+from utils.loader import load_json
 
-st.title("👥 Crowd")
+st.title("👥 Crowd Status")
 
-st.info("Coming soon...")
+crowd = load_json("crowd.json")
+
+st.table(crowd)

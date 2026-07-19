@@ -1,33 +1,25 @@
 import streamlit as st
 
-st.title("🏠 Home")
+st.title("🏟️ ArenaIQ")
 
-st.write("Welcome to ArenaIQ!")
+st.markdown("""
+## AI Smart Stadium & Tournament Operations Assistant
+
+### Features
+- 💬 AI Assistant
+- 🗺️ Smart Navigation
+- 🍔 Food Recommendations
+- 🚗 Parking Status
+- 👥 Crowd Monitoring
+- 🚑 Emergency Assistance
+- 🏆 Tournament Schedule
+- 📊 Analytics
+
+Use the sidebar to explore each module.
+""")
 
 col1, col2, col3 = st.columns(3)
 
-with col1:
-    st.metric("Visitors", "12,450")
-
-with col2:
-    st.metric("Parking", "72%")
-
-with col3:
-    st.metric("Crowd", "Medium")
-
-st.divider()
-
-st.subheader("Features")
-
-features = [
-    "🧭 Smart Navigation",
-    "🍔 Food Recommendations",
-    "🚗 Parking Assistant",
-    "👥 Crowd Intelligence",
-    "🏆 Tournament Operations",
-    "🚑 Emergency Support",
-    "📊 Analytics Dashboard"
-]
-
-for feature in features:
-    st.success(feature)
+col1.metric("Visitors", "12,450")
+col2.metric("Parking", "72%")
+col3.metric("Crowd", "Medium")

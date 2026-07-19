@@ -1,5 +1,8 @@
 import streamlit as st
+from utils.loader import load_json
 
-st.title("🍔 Food")
+st.title("🍔 Food Stalls")
 
-st.info("Coming soon...")
+food = load_json("food_stalls.json")
+
+st.table(food)

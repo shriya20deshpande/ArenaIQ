@@ -1,51 +1,49 @@
 {
-    "gates": [
-        {
-            "id": "Gate 1",
-            "x": 0,
-            "y": 0
-        },
-        {
-            "id": "Gate 2",
-            "x": 100,
-            "y": 0
-        },
-        {
-            "id": "Gate 3",
-            "x": 0,
-            "y": 100
-        },
-        {
-            "id": "Gate 4",
-            "x": 100,
-            "y": 100
-        }
-    ],
-
-    "locations": [
-
-        {
-            "name":"Food Court",
-            "type":"food",
-            "near":"Gate 2"
-        },
-
-        {
-            "name":"Medical Center",
-            "type":"medical",
-            "near":"Gate 3"
-        },
-
-        {
-            "name":"Parking A",
-            "type":"parking",
-            "near":"Gate 1"
-        },
-
-        {
-            "name":"Washroom W1",
-            "type":"washroom",
-            "near":"Gate 4"
-        }
-    ]
+  "nodes": [
+    "Gate 1",
+    "Gate 2",
+    "Gate 3",
+    "Gate 4",
+    "Food Court",
+    "Medical Center",
+    "Parking A",
+    "Washroom W1"
+  ],
+  "edges": [
+    {
+      "from": "Gate 1",
+      "to": "Parking A",
+      "distance": 50
+    },
+    {
+      "from": "Gate 1",
+      "to": "Gate 2",
+      "distance": 120
+    },
+    {
+      "from": "Gate 2",
+      "to": "Food Court",
+      "distance": 70
+    },
+    {
+      "from": "Gate 2",
+      "to": "Gate 4",
+      "distance": 110
+    },
+    {
+      "from": "Gate 3",
+      "to": "Medical Center",
+      "distance": 60
+    },
+    {
+      "from": "Gate 3",
+      "to": "Gate 4",
+      "distance": 100
+    },
+    {
+      "from": "Gate 4",
+      "to": "Washroom W1",
+      "distance": 40
+    }
+  ]
 }

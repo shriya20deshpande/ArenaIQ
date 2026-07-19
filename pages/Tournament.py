@@ -1,5 +1,8 @@
 import streamlit as st
+from utils.loader import load_json
 
 st.title("🏆 Tournament")
 
-st.info("Coming soon...")
+matches = load_json("schedule.json")
+
+st.table(matches)

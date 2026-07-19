@@ -6,6 +6,14 @@ def initialize_session():
         st.session_state.messages = [
             {
                 "role": "assistant",
-                "content": "👋 Hi! I'm ArenaIQ. I can help you with navigation, food, parking, crowd updates, tournaments, and emergencies."
+                "content": "👋 Welcome to ArenaIQ! I'm your Smart Stadium Assistant."
             }
         ]
+
+    if "context" not in st.session_state:
+        st.session_state.context = {
+            "intent": None,
+            "food_type": None,
+            "budget": None,
+            "gate": None
+        }
