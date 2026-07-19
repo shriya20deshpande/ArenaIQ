@@ -1,0 +1,51 @@
+{
+    "gates": [
+        {
+            "id": "Gate 1",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "id": "Gate 2",
+            "x": 100,
+            "y": 0
+        },
+        {
+            "id": "Gate 3",
+            "x": 0,
+            "y": 100
+        },
+        {
+            "id": "Gate 4",
+            "x": 100,
+            "y": 100
+        }
+    ],
+
+    "locations": [
+
+        {
+            "name":"Food Court",
+            "type":"food",
+            "near":"Gate 2"
+        },
+
+        {
+            "name":"Medical Center",
+            "type":"medical",
+            "near":"Gate 3"
+        },
+
+        {
+            "name":"Parking A",
+            "type":"parking",
+            "near":"Gate 1"
+        },
+
+        {
+            "name":"Washroom W1",
+            "type":"washroom",
+            "near":"Gate 4"
+        }
+    ]
+}

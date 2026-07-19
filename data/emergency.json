@@ -1,0 +1,11 @@
+[
+    {
+        "name":"Medical Center",
+        "gate":"Gate 3"
+    },
+
+    {
+        "name":"Emergency Exit",
+        "gate":"Gate 4"
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "gate":"Gate 1",
+        "level":"Low"
+    },
+
+    {
+        "gate":"Gate 2",
+        "level":"Medium"
+    },
+
+    {
+        "gate":"Gate 3",
+        "level":"High"
+    },
+
+    {
+        "gate":"Gate 4",
+        "level":"Low"
+    }
+]

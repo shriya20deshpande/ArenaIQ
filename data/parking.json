@@ -1,0 +1,13 @@
+[
+    {
+        "name":"Parking A",
+        "capacity":500,
+        "occupied":340
+    },
+
+    {
+        "name":"Parking B",
+        "capacity":600,
+        "occupied":510
+    }
+]

@@ -1,0 +1,28 @@
+[
+    {
+        "name":"Veg Fiesta",
+        "type":"Vegetarian",
+        "price":250,
+        "gate":"Gate 2",
+        "queue":"Low",
+        "rating":4.8
+    },
+
+    {
+        "name":"Burger Hub",
+        "type":"Fast Food",
+        "price":350,
+        "gate":"Gate 1",
+        "queue":"Medium",
+        "rating":4.5
+    },
+
+    {
+        "name":"Pizza Corner",
+        "type":"Italian",
+        "price":450,
+        "gate":"Gate 4",
+        "queue":"High",
+        "rating":4.7
+    }
+]
